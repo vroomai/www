@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<head>
+  <title>Vroom AI</title>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito+Sans&family=Tinos:ital,wght@1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      font-size: clamp(14px, 1.5vw, 16px);
+    }
+
+    body {
+      background: #1e45fb;
+      color: #ebeeff;
+
+      font-family: "Nunito Sans";
+      font-weight: 400;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6rem;
+
+      padding-top: 6vh;
+    }
+
+    h1 {
+      font-family: "Tinos";
+      font-size: 4.5rem;
+      font-style: italic;
+      font-weight: 700;
+    }
+
+    h1 span {
+      font-family: "Nunito Sans";
+      font-weight: 300;
+      font-style: normal;
+      font-size: 1.25rem;
+
+      position: relative;
+      top: -1.5rem;
+      left: -0.4rem;
+    }
+
+    main,
+    header {
+      width: 85%;
+      max-width: 900px;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    h2 {
+      font-family: "Nunito Sans";
+      font-style: normal;
+      font-weight: 300;
+      font-size: 2rem;
+      line-height: 125%;
+    }
+
+    section {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    section p {
+      font-style: normal;
+      font-weight: 300;
+      font-size: 1.2rem;
+    }
+
+    section.example {
+      display: flex;
+      flex-direction: row;
+      justify-content: right;
+    }
+
+    section.example img {
+      width: 20rem;
+    }
+
+    @media only screen and (max-width: 600px) {
+      main {
+        grid-template-columns: 1fr;
+        gap: 5rem;
+      }
+
+      section.example {
+        padding: 0 5rem;
+      }
+
+      section.example img {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>vroom <span>AI</span></h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Generate sounds from words.<br />In your DAW.</h2>
+
+      <p>
+        Use the latest text-to-audio AI models to rapidly generate samples in
+        your DAW.
+      </p>
+
+      <p>No GPU required - we’ll do the heavy lifting.</p>
+    </section>
+
+    <section class="example">
+      <img src="example.svg" />
+    </section>
+  </main>
+</body>
