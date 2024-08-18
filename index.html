@@ -1,164 +1,163 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
-  <title>Vroom AI</title>
-
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Nunito+Sans&family=Tinos:ital,wght@1,700&display=swap"
-    rel="stylesheet"
-  />
-
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
-    crossorigin="anonymous"
-  />
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-    }
-
-    :root {
-      font-size: clamp(14px, 1.5vw, 16px);
-    }
-
-    body {
-      background: #1e45fb;
-      color: #ebeeff;
-
-      font-family: "Nunito Sans";
-      font-weight: 400;
-
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6rem;
-
-      padding-top: 6vh;
-      padding-bottom: 6vh;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: inherit;
-    }
-
-    h1 {
-      font-family: "Tinos";
-      font-size: 4.5rem;
-      font-style: italic;
-      font-weight: 700;
-    }
-
-    h1 span {
-      font-family: "Nunito Sans";
-      font-weight: 300;
-      font-style: normal;
-      font-size: 1.25rem;
-
-      position: relative;
-      top: -1.5rem;
-      left: -0.4rem;
-    }
-
-    main,
-    header {
-      width: 85%;
-      max-width: 900px;
-    }
-
-    main {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
-    }
-
-    h2 {
-      font-family: "Nunito Sans";
-      font-style: normal;
-      font-weight: 300;
-      font-size: 2rem;
-      line-height: 125%;
-    }
-
-    section {
-      display: flex;
-      flex-direction: column;
-      gap: 2rem;
-    }
-
-    section p {
-      font-style: normal;
-      font-weight: 300;
-      font-size: 1.2rem;
-      line-height: 150%;
-    }
-
-    section.example {
-      display: flex;
-      flex-direction: row;
-      justify-content: right;
-    }
-
-    section.example img {
-      width: 20rem;
-    }
-
-    @media only screen and (max-width: 600px) {
-      body {
-        gap: 3rem;
-      }
-
-      main {
-        grid-template-columns: 1fr;
-        gap: 5rem;
-      }
-
-      section.example {
-        padding: 0 6vw;
-      }
-
-      section.example img {
-        width: 100%;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vroom AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans&family=Tinos:ital,wght@1,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+            color: #1e45fb;
+        }
+        .header {
+            position: relative;
+            margin-bottom: 5px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            font-family: 'Tinos', serif;
+            font-size: 56px;
+            font-style: italic;
+            font-weight: 700;
+            margin-bottom: 0;
+            position: relative;
+            display: inline-block;
+        }
+        .ai {
+            font-family: 'Nunito Sans', sans-serif;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 700;
+            vertical-align: super;
+            position: absolute;
+            top: 0.5em;
+            right: -1em;
+        }
+        .names {
+            font-size: 18px;
+            margin-top: 5px;
+            margin-bottom: 30px;
+        }
+        .content {
+            max-width: 600px;
+            text-align: left;
+        }
+        .category {
+            margin-top: 40px;
+            border-top: 2px solid #1e45fb;
+            padding-top: 10px;
+            position: relative;
+        }
+        .category h2 {
+            position: absolute;
+            top: -25px;
+            left: 0;
+            background-color: #f5f5f5;
+            padding-right: 10px;
+            margin: 0;
+        }
+        .project {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .project img {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            margin-top: 20px;
+        }
+        .project-info h3 {
+            margin-top: 0;
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+        .project-url {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+        .award {
+            font-style: italic;
+        }
+        a {
+            color: #1e45fb;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>vroom <span>AI</span></h1>
-  </header>
-
-  <main>
-    <section>
-      <h2>Generate sounds from words.<br />In your DAW.</h2>
-
-      <p>
-        Use the latest text-to-audio AI models to rapidly generate samples in
-        your DAW.
-      </p>
-
-      <p>No GPU required - we’ll do the heavy lifting.</p>
-
-      <p>
-        Check out our
-        <a href="https://github.com/vroomai/vst"
-          >code on Github <i class="fa-solid fa-square-arrow-up-right"></i
-        ></a>
-      </p>
-
-      <p></p>
-    </section>
-
-    <section class="example">
-      <img src="example.svg" />
-    </section>
-  </main>
+    <div class="header">
+        <h1>vroom<span class="ai">AI</span></h1>
+        <div class="names"><a href="x.com/_barneyhill">Barney Hill</a> &nbsp;&nbsp; <a href="x.com/montyanderson">Monty Anderson</a></div>
+    </div>
+    <div class="content">
+        <p>
+            We work on open-source experiments for finding and manipulating sound with AI. While there has been intense commercial interest in AI <i>Muzak</i> generation we believe that these new technologies will facilitate the creation of novel sounds, facilitating new forms of artistic expression.
+        </p>
+        <p>
+            Software has played a key role in the new music genres for decades. Music trackers made IDM possible in the 90s. DAWs led to hyperpop in the 2010s. How will new technologies shape music in the 2020s?
+        </p>
+        
+        <div class="category">
+            <h2>New ways to make music</h2>
+            <div class="project">
+                <div class="project-info">
+                    <h3>Vroom Live</h3>
+                    <p class="project-url"><a href="https://github.com/vroomai/live">github.com/vroomai/live</a></p>
+                    <p>Chat directly with your Ableton Live session. Manipulate tracks, instruments, and devices, and modulate parameters using GPT4.</p>
+                    <p>Awarded "Best Presentation" at Timbre Tools Hackathon 2024 🎉</p>
+                </div>
+                <img src="https://raw.githubusercontent.com/vroomai/live/main/screenshot.png" alt="Vroom Live"/>
+            </div>
+            <div class="project">
+                <div class="project-info">
+                    <h3>Vroom VST</h3>
+                    <p class="project-url"><a href="https://github.com/vroomai/vst">github.com/vroomai/vst</a></p>
+                    <p>Generate sounds from words directly in your DAW. A VST plugin delivering the latest text-to-audio AI models to artists.</p>
+                    <p>Featured in Ableton's blog post, <a href="https://www.ableton.com/en/blog/ai-and-music-making-the-state-of-play/">AI and Music-Making</a>.</p>
+                </div>
+                <img src="https://raw.githubusercontent.com/vroomai/vst/main/screenshot.png" alt="Vroom VST"/>
+            </div>
+        </div>
+        <br>
+        <div class="category">
+            <h2>New ways to find music</h2>
+            <div class="project">
+              <div class="project-info">
+                <h3>Field*</h3>
+                <p class="project-url"><a href="https://www.barneyhill.com/pages/fieldstar">www.barneyhill.com/pages/fieldstar</a></p>
+                <p>Explore a map of 1.8 million tracks based on audio similarity.</p>
+              </div>
+              <img src="https://raw.githubusercontent.com/barneyhill/www/main/assets/fieldstar.png" alt="Fieldstar"/>
+            </div>
+            <div class="project">
+              <div class="project-info">
+                <h3>nts-tracklists</h3>
+                <p class="project-url"><a href="https://www.barneyhill.com/pages/nts-tracklists">www.barneyhill.com/pages/nts-tracklists</a></p>
+                <p>Browse <a href="nts.live">nts.live</a> tracklists linked by common tracks.</p>
+              </div>
+              <img src="https://raw.githubusercontent.com/barneyhill/www/main/assets/nts-tracklists.png" alt="nts-tracklists"/>
+            </div>
+        </div>
+      </div>
+      <br>
 </body>
+</html>
